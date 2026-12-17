@@ -1,0 +1,13 @@
+body{
+    background-color: black;
+}
+h1{
+    color:red;
+    text-align: center;
+}
+
+p {
+    color:orange;
+    font-family: arial, sans-serif;
+    font-size: 45px;
+}
