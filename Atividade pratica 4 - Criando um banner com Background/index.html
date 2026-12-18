@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Banner com Background</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        .banner {
+            background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+            url("https://images.unsplash.com/photo-1797353687226-3ddffd7dfeff?w=500&auto=format&fit=crop&q=60");
+
+            background-size: cover;
+            background-position: center;
+            height: 400px;
+            color: #FF0090;
+
+            /* Centralizar o texto no banner */
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 25px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="banner">
+        <h1>PAZ</h1>
+        <p>Melhor Momento!</p>
+    </div>
+
+</body>
+</html>
