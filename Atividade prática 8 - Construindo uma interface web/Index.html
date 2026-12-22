@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Crochê com Amor</title>
+
+    <!-- FONTES -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Pacifico&display=swap" rel="stylesheet">
+
+    <style>
+
+    /* CONFIGURAÇÕES GERAIS */
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        font-family: 'Poppins', sans-serif;
+        background-color: #fff8fa;
+        color: #4b1730;
+        line-height: 1.6;
+    }
+
+    /* CABEÇALHO */
+
+    header {
+        background-color: #a90050;
+        color: white;
+        padding: 20px 6%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+
+    header h1 {
+        font-family: 'Pacifico', cursive;
+        font-size: 28px;
+    }
+
+    nav {
+        display: flex;
+        gap: 20px;
+    }
+
+    nav a {
+        color: white;
+        text-decoration: none;
+        font-weight: 500;
+    }
+
+    nav a:hover {
+        color: #ffc2d9;
+    }
+
+    /* BANNER */
+
+    .banner {
+        min-height: 400px;
+        background: linear-gradient(
+            rgba(75, 10, 42, 0.55),
+            rgba(75, 10, 42, 0.55)
+        ),
+        url('https://images.unsplash.com/photo-1604881988758-f76ad2f7aac1?w=1400')
+        center/cover no-repeat;
+
+        display: flex;
+        align-items: center;
+        padding: 50px 8%;
+        color: white;
+    }
+
+    .banner-texto {
+        max-width: 550px;
+    }
+
+    .banner h2 {
+        font-size: 42px;
+        margin-bottom: 15px;
+    }
+
+    .banner p {
+        font-size: 18px;
+        margin-bottom: 25px;
+    }
+
+    /* BOTÃO */
+
+    .botao {
+        display: inline-block;
+        background-color: #e93683;
+        color: white;
+        padding: 13px 25px;
+        border-radius: 30px;
+        text-decoration: none;
+        font-weight: 600;
+    }
+
+    .botao:hover {
+        background-color: #a90050;
+    }
+
+    /* PRODUTOS */
+
+    .produtos {
+        padding: 60px 7%;
+        text-align: center;
+    }
+
+    .produtos h2,
+    .sobre h2,
+    .contato h2 {
+        font-size: 30px;
+        color: #a90050;
+        margin-bottom: 12px;
+    }
+
+    .container {
+        display: flex;
+        justify-content: center;
+        gap: 25px;
+        flex-wrap: wrap;
+        margin-top: 35px;
+    }
+
+    .card {
+        background-color: white;
+        width: 280px;
+        border-radius: 15px;
+        overflow: hidden;
+        box-shadow: 0 4px 15px rgba(169, 0, 80, 0.12);
+        padding-bottom: 20px;
+    }
+
+    .card img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+    }
+
+    .card h3 {
+        color: #a90050;
+        margin: 15px 0 5px;
+    }
+
+    /* SOBRE */
+
+    .sobre {
+        background-color: #fce0eb;
+        padding: 60px 10%;
+        text-align: center;
+    }
+
+    .sobre p {
+        max-width: 750px;
+        margin: auto;
+    }
+
+    /* CONTATO */
+
+    .contato {
+        padding: 60px 20px;
+        text-align: center;
+    }
+
+    .contato p {
+        margin-bottom: 25px;
+    }
+
+    /* RODAPÉ */
+
+    footer {
+        background-color: #a90050;
+        color: white;
+        text-align: center;
+        padding: 25px;
+    }
+
+    /* RESPONSIVIDADE */
+
+    @media (max-width: 768px) {
+
+        header {
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        nav {
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .banner {
+            min-height: 350px;
+        }
+
+        .banner h2 {
+            font-size: 30px;
+        }
+
+        .container {
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .card {
+            width: 100%;
+            max-width: 350px;
+        }
+    }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+
+    <header>
+        <h1>Crochê com Amor 🧶</h1>
+
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#produtos">Produtos</a>
+            <a href="#sobre">Sobre nós</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+
+    <!-- BANNER PRINCIPAL -->
+
+    <section class="banner" id="inicio">
+
+        <div class="banner-texto">
+
+            <h2>Feito à mão, com amor!</h2>
+
+            <p>
+                Peças únicas e especiais,
+                feitas artesanalmente para você.
+            </p>
+
+            <a href="#produtos" class="botao">
+                Conheça nossos produtos
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- PRODUTOS -->
+
+    <section class="produtos" id="produtos">
+
+        <h2>Nossos Produtos</h2>
+
+        <p>
+            Artesanato feito com carinho em cada detalhe.
+        </p>
+
+        <div class="container">
+
+            <div class="card">
+
+                <img src="https://placehold.co/300x220/f8d7e5/8b174d?text=Bolsas+de+Croche" alt="Bolsas de crochê">
+
+                <h3>Bolsas de Crochê</h3>
+
+                <p>Modelos exclusivos e delicados.</p>
+
+            </div>
+
+            <div class="card">
+
+                <img src="https://placehold.co/300x220/f8d7e5/8b174d?text=Amigurumis" alt="Amigurumis">
+
+                <h3>Amigurumis</h3>
+
+                <p>Bichinhos artesanais encantadores.</p>
+
+            </div>
+
+            <div class="card">
+
+                <img src="https://placehold.co/300x220/f8d7e5/8b174d?text=Decoracao" alt="Decoração de crochê">
+
+                <h3>Decoração</h3>
+
+                <p>Peças para deixar sua casa especial.</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- SOBRE A LOJA -->
+
+    <section class="sobre" id="sobre">
+
+        <h2>Sobre a nossa loja</h2>
+
+        <p>
+            A Crochê com Amor nasceu da paixão pelo artesanato.
+            Produzimos peças feitas à mão, com dedicação,
+            criatividade e muito carinho.
+            Cada produto é único e carrega um toque especial
+            de amor e delicadeza.
+        </p>
+
+    </section>
+
+    <!-- CONTATO -->
+
+    <section class="contato" id="contato">
+
+        <h2>Entre em contato!</h2>
+
+        <p>Gostou de alguma peça? Faça sua encomenda!</p>
+
+        <a href="https://wa.me/5581999999999" class="botao">
+            Fale conosco pelo WhatsApp
+        </a>
+
+    </section>
+
+    <!-- RODAPÉ -->
+
+    <footer>
+
+        <p>© 2026 Crochê com Amor</p>
+
+        <p>Feito à mão, feito com carinho! 💗</p>
+
+    </footer>
+
+</body>
+</html>
+
